@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Two2Tango — Apps, Support &amp; Privacy</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #0f1713;
+      --card: #16231d;
+      --text: #f3f5f4;
+      --muted: #a6b4ad;
+      --accent: #d4af37;
+      --border: rgba(255, 255, 255, 0.1);
+    }
+    @media (prefers-color-scheme: light) {
+      :root {
+        --bg: #f6f7f6;
+        --card: #ffffff;
+        --text: #16201b;
+        --muted: #526159;
+        --accent: #9a7b1c;
+        --border: rgba(0, 0, 0, 0.08);
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      padding: 40px 20px;
+    }
+    .container {
+      max-width: 720px;
+      margin: 0 auto;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 36px 32px;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.12);
+    }
+    .badge {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 8px;
+    }
+    h1 {
+      margin: 0 0 10px;
+      font-size: 32px;
+      line-height: 1.2;
+    }
+    h2 {
+      margin: 28px 0 10px;
+      font-size: 18px;
+    }
+    p {
+      margin: 0 0 18px;
+      color: var(--muted);
+    }
+    .app-list {
+      margin: 0 0 24px;
+      padding-left: 20px;
+      color: var(--muted);
+    }
+    .links {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 14px;
+      margin-top: 24px;
+    }
+    a.button {
+      display: block;
+      text-decoration: none;
+      padding: 16px 18px;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+      color: var(--text);
+      font-weight: 600;
+      transition: transform 0.12s ease, border-color 0.12s ease;
+    }
+    a.button:hover {
+      transform: translateY(-1px);
+      border-color: var(--accent);
+    }
+    a.button span {
+      display: block;
+      font-size: 13px;
+      font-weight: 400;
+      color: var(--muted);
+      margin-top: 4px;
+    }
+    footer {
+      margin-top: 28px;
+      text-align: center;
+      font-size: 13px;
+      color: var(--muted);
+    }
+    footer a { color: var(--accent); text-decoration: none; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="card">
+      <div class="badge">Independent App Studio</div>
+      <h1>Two2Tango</h1>
+      <p>
+        Thoughtfully crafted games and apps for iPhone, iPad, Mac, Apple TV, and Apple Watch.
+      </p>
+
+      <h2>Our Apps</h2>
+      <ul class="app-list">
+        <li><strong>Blackjack Go</strong> — Classic Blackjack, Basic Strategy training, and Card Counting practice.</li>
+      </ul>
+
+      <div class="links">
+        <a class="button" href="support.html">
+          App Support
+          <span>FAQs, troubleshooting, and contact info</span>
+        </a>
+        <a class="button" href="privacy.html">
+          Privacy Policy
+          <span>How your data is handled across Two2Tango apps</span>
+        </a>
+      </div>
+    </div>
+    <footer>
+      &copy; 2026 Two2Tango &middot; <a href="mailto:Two2Tango247@gmail.com">Two2Tango247@gmail.com</a>
+    </footer>
+  </div>
+</body>
+</html>
